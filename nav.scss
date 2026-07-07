@@ -1,0 +1,36 @@
+@use  "base";
+
+.navbar {
+  background:$primary-color;
+  color: $fontcolor;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration:$text-decoration;
+
+  .logo {
+    font-size: $fontsize;
+    font-weight: bold;
+    text-transform: $text-transform;
+    align-items:center;
+    
+  }
+  .menuu {
+    display: flex;
+    text-decoration: $text-decoration;
+    color: $fontcolor;
+    gap: 60px;
+    text-decoration: none;
+    text-transform: uppercase;
+
+  
+    a {
+     
+      color: rgb(255, 255, 255);
+      &:hover {
+        color: rgb(226, 142, 15);
+      }
+    }
+  }
+}
